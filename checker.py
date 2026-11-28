@@ -16,6 +16,7 @@ from normalizer import normalize_station
 from physical_validator import validate_rules, validate_station_physical
 from validator import validate_pack
 from anomaly_detector import detect_station_anomalies_detailed
+from gps_validator import validate_gps_station
 
 
 def _load_station_json(loaded_dir: Path, station_ids: list[str]) -> list[dict[str, Any]]:
@@ -60,8 +61,14 @@ def _summary_by_station(stations: list[dict[str, Any]], anomalies: list[dict[str
     for station in stations:
         station_id = station["station_id"]
         items = by_station[station_id]
-        records = {(station_id, row) for item in items for row in item.get("affected_records", []) if row is not None}
-        cells = {(station_id, row, item.get("channel")) for item in items for row in item.get("affected_records", []) if row is not None and item.get("channel")}
+        gps_items = [item for item in items if item.get("anomaly_type", "").startswith("GPS_")]
+        weather_items = [item for item in items if not item.get("anomaly_type", "").startswith("GPS_")]
+        records = {(station_id, row) for item in weather_items for row in item.get("affected_records", []) if row is not None}
+        cells = {(station_id, row, item.get("channel")) for item in weather_items for row in item.get("affected_records", []) if row is not None and item.get("channel") and not item.get("channel", "").startswith("gps") and item.get("channel") != "logger_clock"}
+        source_timestamps = {record.get("source_row_number"): (record.get("values") or {}).get("timestamp_utc") for record in station.get("records", [])}
+        gps_rows = {(station_id, row) for item in gps_items for row in item.get("affected_records", []) if row is not None}
+        gps_timestamps = {source_timestamps.get(row) for _, row in gps_rows if source_timestamps.get(row) is not None}
+        gps_sentences = {line for item in gps_items for line in item.get("gps_source_line_references", []) if line is not None}
         counts = {kind: sum(item.get("anomaly_type") == kind for item in items) for kind in ("PHYSICAL_RANGE_VIOLATION", "SUSPICIOUS_RANGE", "SPIKE", "FLATLINE", "PERSISTENT_SHIFT", "GRADUAL_DRIFT", "SCALE_CHANGE")}
         structural = station.get("validation_summary", {})
         summaries.append({
@@ -73,10 +80,17 @@ def _summary_by_station(stations: list[dict[str, Any]], anomalies: list[dict[str
             "persistent_shift_events": counts["PERSISTENT_SHIFT"],
             "gradual_drift_events": counts["GRADUAL_DRIFT"],
             "scale_change_events": counts["SCALE_CHANGE"],
+            "gps_events": sum(item.get("anomaly_type", "").startswith("GPS_") for item in items),
+            "affected_gps_sentences": len(gps_sentences),
+            "gps_anomaly_events": len(gps_items),
+            "gps_affected_weather_timestamps": len(gps_timestamps),
+            "gps_affected_weather_observations": len(gps_rows),
+            "gps_affected_weather_sensor_cells": 0,
             "total_anomaly_events": len(items),
+            "weather_anomaly_events": len(weather_items),
             "unique_affected_observations": len(records),
             "unique_affected_sensor_cells": len(cells),
-            "affected_channels": sorted({item["channel"] for item in items if item.get("channel")}),
+            "affected_channels": sorted({item["channel"] for item in weather_items if item.get("channel")}),
             "structural_duplicate_timestamps": structural.get("duplicate_timestamps", 0),
             "structural_missing_intervals": structural.get("missing_intervals", 0),
         })
@@ -100,13 +114,14 @@ def _provisional_summary_by_station(stations: list[dict[str, Any]], candidates: 
 
 
 def _write_anomaly_csv(path: Path, anomalies: list[dict[str, Any]]) -> None:
-    fields = ["anomaly_id", "station_id", "channel", "start_utc", "end_utc", "anomaly_type", "original_value", "affected_records", "duration_minutes", "rule_id", "severity", "evidence", "action"]
+    fields = ["anomaly_id", "station_id", "channel", "start_utc", "end_utc", "anomaly_type", "original_value", "affected_records", "gps_source_line_references", "observed_offset_seconds", "duration_minutes", "rule_id", "severity", "confidence", "evidence", "action"]
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields)
         writer.writeheader()
         for anomaly in anomalies:
             row = {field: anomaly.get(field) for field in fields}
             row["affected_records"] = json.dumps(anomaly.get("affected_records", []), ensure_ascii=False)
+            row["gps_source_line_references"] = json.dumps(anomaly.get("gps_source_line_references", []), ensure_ascii=False)
             row["evidence"] = json.dumps(anomaly.get("evidence", {}), ensure_ascii=False, sort_keys=True)
             writer.writerow(row)
 
@@ -128,6 +143,7 @@ def run_checker_with_rules(data_pack: Path, output_dir: Path, rules_path: Path) 
     physical_results: dict[str, dict[str, Any]] = {}
     for station in validated["stations"]:
         physical = validate_station_physical(station, rules, station.get("structural_anomalies", []))
+        gps_result = validate_gps_station(station, rules)
         peer_stations = [peer for peer in validated["stations"] if peer.get("station_id") != station.get("station_id")]
         temporal_result = detect_station_anomalies_detailed(station, rules, physical["ineligible_cells"], station.get("structural_anomalies", []), peer_stations)
         temporal = temporal_result["confirmed"]
@@ -137,8 +153,10 @@ def run_checker_with_rules(data_pack: Path, output_dir: Path, rules_path: Path) 
         station["physical_anomalies"] = physical["anomalies"]
         station["temporal_anomalies"] = temporal
         station["provisional_candidates"] = temporal_result["provisional"]
+        station["gps_validation"] = {"parsed_records": gps_result["parsed_records"], "alignment_status": gps_result["alignment_status"], "proposed_timestamp_alignment": gps_result["proposed_timestamp_alignment"]}
         all_anomalies.extend(physical["anomalies"])
         all_anomalies.extend(temporal)
+        all_anomalies.extend(gps_result["anomalies"])
 
     # Loader issues are retained in the central anomaly collection so a
     # missing/unreadable source is not lost between phases.
@@ -159,6 +177,7 @@ def run_checker_with_rules(data_pack: Path, output_dir: Path, rules_path: Path) 
 
     all_anomalies = _standardize_anomalies(all_anomalies, "ANOM")
     provisional_candidates = _standardize_anomalies(provisional_candidates, "CAND")
+    gps_anomalies = [item for item in all_anomalies if item.get("anomaly_type", "").startswith("GPS_")]
     anomaly_summaries = _summary_by_station(validated["stations"], all_anomalies)
     provisional_summaries = _provisional_summary_by_station(validated["stations"], provisional_candidates)
 
@@ -173,6 +192,8 @@ def run_checker_with_rules(data_pack: Path, output_dir: Path, rules_path: Path) 
     (output_dir / "structural_anomalies.json").write_text(json.dumps({"anomalies": _standardize_anomalies(validated["anomalies"], "STRUCT")}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output_dir / "detected_anomalies.json").write_text(json.dumps({"anomalies": all_anomalies}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     _write_anomaly_csv(output_dir / "detected_anomalies.csv", all_anomalies)
+    (output_dir / "gps_anomalies.json").write_text(json.dumps({"anomalies": gps_anomalies}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (output_dir / "gps_alignment_proposals.json").write_text(json.dumps({"stations": [{"station_id": station["station_id"], "alignment_status": station.get("gps_validation", {}).get("alignment_status"), "proposals": station.get("gps_validation", {}).get("proposed_timestamp_alignment", [])} for station in validated["stations"]]}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output_dir / "provisional_candidates.json").write_text(json.dumps({"candidates": provisional_candidates}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     _write_anomaly_csv(output_dir / "provisional_candidates.csv", provisional_candidates)
     with (output_dir / "anomaly_summary.csv").open("w", encoding="utf-8", newline="") as handle:

@@ -28,6 +28,16 @@
       "minimum_peer_stations": 2
     }
   },
+  "gps": {
+    "location_tolerance_m": 250,
+    "persistent_location_min_fixes": 3,
+    "persistent_location_min_duration_minutes": 120,
+    "clock_offset_tolerance_seconds": 2,
+    "persistent_clock_min_fixes": 3,
+    "persistent_clock_min_duration_minutes": 120,
+    "weather_association_tolerance_minutes": 10,
+    "logger_timestamp_is_utc": true
+  },
   "temperature": {
     "min": -42,
     "max": 60,
