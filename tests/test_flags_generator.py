@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from flags_generator import generate_flags
+from helper.flags_generator import generate_flags
 
 
 class FlagsGeneratorTests(unittest.TestCase):

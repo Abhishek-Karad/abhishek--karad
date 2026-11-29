@@ -1,7 +1,7 @@
 import unittest
 
-from normalizer import normalize_station
-from validator import validate_station
+from helper.normalizer import normalize_station
+from helper.validator import validate_station
 
 
 def station(records, *, interval="10"):

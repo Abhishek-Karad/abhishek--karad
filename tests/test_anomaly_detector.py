@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timedelta
 
-from anomaly_detector import detect_flatlines, detect_persistent_shifts, detect_spikes
+from helper.anomaly_detector import detect_flatlines, detect_persistent_shifts, detect_spikes
 
 
 def rec(index, value, channel="temp_c"):

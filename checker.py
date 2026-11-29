@@ -11,13 +11,14 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from loader import load_data_pack
-from normalizer import normalize_station
-from physical_validator import validate_rules, validate_station_physical
-from validator import validate_pack
-from anomaly_detector import detect_station_anomalies_detailed
-from gps_validator import validate_gps_station
-from flags_generator import generate_flags
+from helper.loader import load_data_pack
+from helper.normalizer import normalize_station
+from helper.physical_validator import validate_rules, validate_station_physical
+from helper.validator import validate_pack
+from helper.anomaly_detector import detect_station_anomalies_detailed
+from helper.gps_validator import validate_gps_station
+from helper.flags_generator import generate_flags
+from helper.report_generator import generate_report
 
 
 def _load_station_json(loaded_dir: Path, station_ids: list[str]) -> list[dict[str, Any]]:
@@ -196,7 +197,8 @@ def run_checker_with_rules(data_pack: Path, output_dir: Path, rules_path: Path) 
     (output_dir / "detected_anomalies.json").write_text(json.dumps({"anomalies": all_anomalies}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     _write_anomaly_csv(output_dir / "detected_anomalies.csv", all_anomalies)
     flag_metadata = {station["station_id"]: station.get("metadata") for station in validated["stations"]}
-    flags_summary = generate_flags(output_dir / "detected_anomalies.json", Path.cwd() / "flags.csv", flag_metadata, gps_alignment_proposals)
+    flags_summary = generate_flags(output_dir / "detected_anomalies.json", Path.cwd() / "flags.csv", flag_metadata, gps_alignment_proposals, output_dir)
+    report_summary = generate_report(data_pack, output_dir, Path.cwd() / "report.html")
     (output_dir / "gps_anomalies.json").write_text(json.dumps({"anomalies": gps_anomalies}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output_dir / "gps_alignment_proposals.json").write_text(json.dumps({"stations": [{"station_id": station["station_id"], "alignment_status": station.get("gps_validation", {}).get("alignment_status"), "proposals": station.get("gps_validation", {}).get("proposed_timestamp_alignment", [])} for station in validated["stations"]]}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output_dir / "provisional_candidates.json").write_text(json.dumps({"candidates": provisional_candidates}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -215,7 +217,7 @@ def run_checker_with_rules(data_pack: Path, output_dir: Path, rules_path: Path) 
             writer.writerows(provisional_summaries)
     (output_dir / "validation_summaries.json").write_text(json.dumps({"summaries": validated["summaries"]}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output_dir / "validated_stations.json").write_text(json.dumps({"stations": validated["stations"]}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    return {"output_dir": str(output_dir), "stations": len(validated["stations"]), "anomalies": len(all_anomalies), "provisional_candidates": len(provisional_candidates), "flags_summary": flags_summary, "summaries": anomaly_summaries}
+    return {"output_dir": str(output_dir), "stations": len(validated["stations"]), "anomalies": len(all_anomalies), "provisional_candidates": len(provisional_candidates), "flags_summary": flags_summary, "report_summary": report_summary, "summaries": anomaly_summaries}
 
 
 def main() -> int:
@@ -235,7 +237,7 @@ def main() -> int:
     except (OSError, ValueError) as exc:
         print(f"error: could not write checker output: {exc}", file=sys.stderr)
         return 2
-    print(json.dumps({key: result[key] for key in ("output_dir", "stations", "anomalies", "provisional_candidates", "flags_summary")}, indent=2))
+    print(json.dumps({key: result[key] for key in ("output_dir", "stations", "anomalies", "provisional_candidates", "flags_summary", "report_summary")}, indent=2))
     return 0
 
 

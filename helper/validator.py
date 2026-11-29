@@ -9,7 +9,7 @@ import math
 from pathlib import Path
 from typing import Any
 
-from normalizer import WEATHER_NUMERIC_COLUMNS
+from .normalizer import WEATHER_NUMERIC_COLUMNS
 
 
 EXPECTED_WEATHER_COLUMNS = {"timestamp_utc", *WEATHER_NUMERIC_COLUMNS}

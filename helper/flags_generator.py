@@ -422,7 +422,7 @@ def _prepare(items: list[dict[str, Any]], metadata: dict[str, dict[str, Any]], a
     return prepared, duplicate_links, {"exact_duplicates_removed": exact_duplicates}
 
 
-def generate_flags(detection_file: str | Path, output_file: str | Path, station_metadata: Any = None, alignment_proposals: dict[str, list[dict[str, Any]]] | None = None) -> dict[str, Any]:
+def generate_flags(detection_file: str | Path, output_file: str | Path, station_metadata: Any = None, alignment_proposals: dict[str, list[dict[str, Any]]] | None = None, artifact_dir: str | Path | None = None) -> dict[str, Any]:
     """Generate validated flags.csv and an unresolved review file."""
     raw_items, source = _load_records(detection_file)
     metadata = _metadata_map(station_metadata)
@@ -474,6 +474,8 @@ def generate_flags(detection_file: str | Path, output_file: str | Path, station_
         raise ValueError("duplicate flags detected before writing output")
     output_path = Path(output_file)
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    artifact_path = Path(artifact_dir) if artifact_dir is not None else output_path.parent
+    artifact_path.mkdir(parents=True, exist_ok=True)
     with output_path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=FLAG_COLUMNS)
         writer.writeheader()
@@ -481,7 +483,7 @@ def generate_flags(detection_file: str | Path, output_file: str | Path, station_
     review_entries = []
     for index, item in enumerate(unresolved, start=1):
         review_entries.append({"review_id": f"REVIEW-{index:06d}", "anomaly_ids": item.get("_consolidated_anomaly_ids", [item.get("_source_anomaly_id")]), "station_id": item.get("station_id"), "channel": item.get("channel"), "issue": item.get("issue"), "start_utc": item.get("start_utc"), "end_utc": item.get("end_utc"), "affected_records": item.get("affected_records", []), "gps_source_line_references": item.get("gps_source_line_references", []), "evidence": item.get("evidence", {}), "reason": "No evidence-supported exclude, correct, or keep action was available."})
-    review_path = output_path.parent / "flags_review.json"
+    review_path = artifact_path / "flags_review.json"
     review_path.write_text(json.dumps({"unresolved": review_entries, "source": str(source)}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     action_counts = {action: sum(flag["action"] == action for flag in flags) for action in sorted(VALID_ACTIONS)}
     station_counts = {station: sum(flag["station_id"] == station for flag in flags) for station in sorted({flag["station_id"] for flag in flags})}
@@ -518,10 +520,11 @@ def generate_flags(detection_file: str | Path, output_file: str | Path, station_
             "gps_source_line_references": source_item.get("gps_source_line_references", []),
         }
     audit = {"input_source": str(source), "records": [{"anomaly_id": anomaly_id, **audit_map.get(anomaly_id, {"status": "unaccounted"})} for anomaly_id in source_ids], "duplicate_links": duplicate_links}
-    (output_path.parent / "flags_audit.json").write_text(json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    audit_path = artifact_path / "flags_audit.json"
+    audit_path.write_text(json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     unaccounted = sum(record["status"] == "unaccounted" for record in audit["records"])
     if unaccounted:
         raise ValueError(f"{unaccounted} input anomaly detections were not accounted for")
-    summary = {**accounting, "input_anomalies": len(raw_items), "unresolved_detections": len(review_entries), "unresolved_input_detections": sum(len(entry["anomaly_ids"]) for entry in review_entries), "final_flags": len(flags), "action_counts": action_counts, "station_flag_counts": station_counts, "output_file": str(output_path), "audit_file": str(output_path.parent / "flags_audit.json")}
-    (output_path.parent / "flags_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    summary = {**accounting, "input_anomalies": len(raw_items), "unresolved_detections": len(review_entries), "unresolved_input_detections": sum(len(entry["anomaly_ids"]) for entry in review_entries), "final_flags": len(flags), "action_counts": action_counts, "station_flag_counts": station_counts, "output_file": str(output_path), "audit_file": str(audit_path)}
+    (artifact_path / "flags_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return summary

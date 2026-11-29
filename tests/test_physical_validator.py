@@ -1,8 +1,8 @@
 import copy
 import unittest
 
-from normalizer import normalize_station
-from physical_validator import validate_rules, validate_station_physical
+from helper.normalizer import normalize_station
+from helper.physical_validator import validate_rules, validate_station_physical
 
 
 RULES = {

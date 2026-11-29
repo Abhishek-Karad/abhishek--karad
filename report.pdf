@@ -1,0 +1,374 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 17445 >>
+stream
+1 0 0 1 0 0 cm
+0.070 0.150 0.230 rg BT /F2 18.0 Tf 32.0 808.0 Td (Weather Network Health Report) Tj ET
+0.320 0.390 0.450 rg BT /F1 8.0 Tf 32.0 791.0 Td (Monitoring period: 2025-03-01 00:00 - 2025-04-11 23:50   |   8 stations monitored) Tj ET
+0.250 0.300 0.350 rg BT /F1 7.2 Tf 32.0 775.0 Td (Existing validation and flagging results are summarized here; no corrections are applied.) Tj ET
+0.090 0.230 0.360 RG 2.0 w 32.0 761.0 m 563.0 761.0 l S
+0.090 0.230 0.360 rg BT /F2 11.0 Tf 32.0 744.0 Td (1 - Sensor Parameter Performance) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 32.0 707.0 82.0 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 35.0 714.0 Td (Station) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 114.0 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 117.0 714.0 Td (Temperature) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 182.7 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 185.7 714.0 Td (Relative humidity) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 251.4 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 254.4 714.0 Td (Atmospheric pressure) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 320.1 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 323.1 714.0 Td (Wind speed) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 388.8 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 391.8 714.0 Td (Wind direction) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 457.5 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 460.5 714.0 Td (Rainfall) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 526.2 707.0 68.7 22.0 re B
+0.090 0.230 0.360 rg BT /F2 6.2 Tf 529.2 714.0 Td (Solar irradiance) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 685.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 693.9 Td (S01 Saddle Ridge Hut) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 693.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 693.9 Td (OK Green) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 251.4 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 693.9 Td (! Yellow) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 693.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 693.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 693.9 Td (OK Green) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 526.2 685.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 693.9 Td (! Yellow) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 663.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 671.9 Td (S02 North Mesa School) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 671.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 671.9 Td (OK Green) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 251.4 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 671.9 Td (! Yellow) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 671.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 671.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 671.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 526.2 663.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 671.9 Td (OK Green) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 641.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 649.9 Td (S03 Valley Library) Tj ET
+0.970 0.870 0.870 rg 0.750 0.800 0.840 RG 114.0 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 649.9 Td (X Red) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 649.9 Td (OK Green) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 251.4 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 649.9 Td (! Yellow) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 649.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 649.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 649.9 Td (OK Green) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 526.2 641.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 649.9 Td (! Yellow) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 619.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 627.9 Td (S04 Foothills Communit...) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 627.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 627.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 251.4 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 627.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 627.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 627.9 Td (OK Green) Tj ET
+0.970 0.870 0.870 rg 0.750 0.800 0.840 RG 457.5 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 627.9 Td (X Red) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 526.2 619.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 627.9 Td (OK Green) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 597.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 605.9 Td (S05 Eastside Rec Centre) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 605.9 Td (OK Green) Tj ET
+0.970 0.870 0.870 rg 0.750 0.800 0.840 RG 182.7 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 605.9 Td (X Red) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 251.4 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 605.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 605.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 605.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 605.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 526.2 597.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 605.9 Td (OK Green) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 575.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 583.9 Td (S06 South Hills Fire S...) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 583.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 583.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 251.4 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 583.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 583.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 583.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 583.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 526.2 575.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 583.9 Td (OK Green) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 553.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 561.9 Td (S07 Riverbend Farm) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 561.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 561.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 251.4 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 561.9 Td (OK Green) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 320.1 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 561.9 Td (! Yellow) Tj ET
+1.000 0.950 0.780 rg 0.750 0.800 0.840 RG 388.8 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 561.9 Td (! Yellow) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 561.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 526.2 553.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 561.9 Td (OK Green) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 531.0 82.0 22.0 re B
+0.150 0.200 0.250 rg BT /F2 6.2 Tf 35.0 539.9 Td (S08 Plains Grange Hall) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 114.0 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 117.0 539.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 182.7 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 185.7 539.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 251.4 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 254.4 539.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 320.1 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 323.1 539.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 388.8 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 391.8 539.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 457.5 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 460.5 539.9 Td (OK Green) Tj ET
+0.860 0.940 0.880 rg 0.750 0.800 0.840 RG 526.2 531.0 68.7 22.0 re B
+0.150 0.200 0.250 rg BT /F1 6.2 Tf 529.2 539.9 Td (OK Green) Tj ET
+0.350 0.400 0.450 rg BT /F1 6.8 Tf 32.0 517.0 Td (GPS, timestamp and station-wide completeness findings remain separate from sensor colours.) Tj ET
+0.090 0.230 0.360 rg BT /F2 11.0 Tf 32.0 499.0 Td (2 - Spring Climate Summary Eligibility) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 32.0 461.0 92.0 23.0 re B
+0.090 0.230 0.360 rg BT /F2 6.1 Tf 35.0 468.0 Td (Station) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 124.0 461.0 45.0 23.0 re B
+0.090 0.230 0.360 rg BT /F2 6.1 Tf 127.0 468.0 Td (Complete) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 169.0 461.0 105.0 23.0 re B
+0.090 0.230 0.360 rg BT /F2 6.1 Tf 172.0 468.0 Td (Main concern) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 274.0 461.0 82.0 23.0 re B
+0.090 0.230 0.360 rg BT /F2 6.1 Tf 277.0 468.0 Td (Recommendation) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 356.0 461.0 206.0 23.0 re B
+0.090 0.230 0.360 rg BT /F2 6.1 Tf 359.0 468.0 Td (Restrictions) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 436.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 446.4 Td (S01 Saddle Ridge Hut) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 436.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 446.4 Td (100.0%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 436.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 446.4 Td (Provisional range concern) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 436.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 446.4 Td (Include selectively) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 436.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 446.4 Td (Exclude flagged cells; retain unaffected data.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 411.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 421.4 Td (S02 North Mesa School) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 411.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 421.4 Td (100.0%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 411.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 421.4 Td (Provisional range concern) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 411.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 421.4 Td (Include selectively) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 411.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 421.4 Td (Exclude flagged cells; retain unaffected data.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 386.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 396.4 Td (S03 Valley Library) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 386.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 396.4 Td (100.0%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 386.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 396.4 Td (Confirmed sensor flatline) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 386.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 396.4 Td (Include selectively) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 386.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 396.4 Td (Exclude flagged cells; retain unaffected data.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 361.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 371.4 Td (S04 Foothills Communit...) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 361.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 371.4 Td (100.0%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 361.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 371.4 Td (Excluded sensor spikes) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 361.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 371.4 Td (Include selectively) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 361.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 371.4 Td (Exclude flagged cells; retain unaffected data.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 336.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 346.4 Td (S05 Eastside Rec Centre) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 336.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 346.4 Td (100.0%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 336.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 346.4 Td (Physically invalid sensor values) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 336.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 346.4 Td (Hold affected data) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 336.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 346.4 Td (Hold affected periods; use unaffected periods.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 311.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 321.4 Td (S06 South Hills Fire S...) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 311.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 321.4 Td (99.4%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 311.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 321.4 Td (Persistent GPS-backed clock shift) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 311.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 321.4 Td (Hold affected data) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 311.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 321.4 Td (Hold affected periods; use unaffected periods.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 286.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 296.4 Td (S07 Riverbend Farm) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 286.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 296.4 Td (100.0%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 286.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 296.4 Td (GPS fix failures) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 286.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 296.4 Td (Include selectively) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 286.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 296.4 Td (Exclude flagged cells; retain unaffected data.) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 261.0 92.0 25.0 re B
+0.150 0.200 0.250 rg BT /F2 6.1 Tf 35.0 271.4 Td (S08 Plains Grange Hall) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 124.0 261.0 45.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 127.0 271.4 Td (96.5%) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 169.0 261.0 105.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 172.0 271.4 Td (Missing reporting interval) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 274.0 261.0 82.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 277.0 271.4 Td (Hold affected data) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 356.0 261.0 206.0 25.0 re B
+0.150 0.200 0.250 rg BT /F1 6.1 Tf 359.0 271.4 Td (Hold affected periods; use unaffected periods.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7108 >>
+stream
+1 0 0 1 0 0 cm
+0.070 0.150 0.230 rg BT /F2 14.0 Tf 32.0 808.0 Td (Weather Network Health Report) Tj ET
+0.090 0.230 0.360 rg BT /F2 11.0 Tf 32.0 790.0 Td (3 - Recommended Technician Visit) Tj ET
+0.970 0.980 0.980 rg 0.720 0.550 0.150 RG 32.0 666.0 531.0 108.0 re B
+0.090 0.230 0.360 rg BT /F2 10.0 Tf 42.0 758.0 Td (Priority visit: S06 - South Hills Fire Station) Tj ET
+0.220 0.280 0.330 rg BT /F1 7.0 Tf 42.0 744.0 Td (Evidence-weighted priority considers severity, persistence, affected observations and unresolved status.) Tj ET
+0.090 0.230 0.360 rg BT /F2 7.5 Tf 42.0 729.0 Td (Key findings:) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 48.0 717.0 Td (- Gps clock offset: 2661 affected observations, 26280 minutes.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 48.0 706.0 Td (- Missing interval: event-level evidence, 360 minutes.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 48.0 695.0 Td (- Gps fix failure: 8 affected observations, 59.9833 minutes.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 48.0 684.0 Td (- Maintenance context: Battery was flat after the cloudy week. Swapped battery, logger rebooted and the clock showed the right time on the screen so I left it.) Tj ET
+0.090 0.230 0.360 rg BT /F2 9.0 Tf 32.0 659.0 Td (One-hour inspection plan) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 40.0 646.0 Td (1. Check logger clock against reliable UTC and record displayed time.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 40.0 635.0 Td (2. Inspect power, communications and restart history.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 40.0 624.0 Td (3. Inspect affected sensor, cabling, mounting and calibration.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 40.0 613.0 Td (4. Record serial numbers and before/after readings without altering history.) Tj ET
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 40.0 602.0 Td (5. Confirm separation of affected and reliable historical periods.) Tj ET
+0.250 0.300 0.350 rg BT /F2 7.2 Tf 32.0 584.0 Td (Second priority: S05 - Eastside Rec Centre.) Tj ET
+0.090 0.230 0.360 rg BT /F2 11.0 Tf 32.0 563.0 Td (4 - Key Network Metrics) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 32.0 526.0 190.0 22.0 re B
+0.090 0.230 0.360 rg BT /F2 7.0 Tf 35.0 533.0 Td (Metric) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 222.0 526.0 75.0 22.0 re B
+0.090 0.230 0.360 rg BT /F2 7.0 Tf 225.0 533.0 Td (Value) Tj ET
+0.910 0.940 0.960 rg 0.750 0.800 0.840 RG 297.0 526.0 266.0 22.0 re B
+0.090 0.230 0.360 rg BT /F2 7.0 Tf 300.0 533.0 Td (Interpretation) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 505.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 513.0 Td (Stations monitored) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 505.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 513.0 Td (8) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 505.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 513.0 Td (Independent station records assessed) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 484.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 492.0 Td (Expected weather observations) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 484.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 492.0 Td (48,384) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 484.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 492.0 Td (Unique expected-grid positions) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 463.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 471.0 Td (Received weather records) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 463.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 471.0 Td (48,314) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 463.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 471.0 Td (Original rows, including duplicates) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 442.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 450.0 Td (Unique timestamp coverage) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 442.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 450.0 Td (48,134) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 442.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 450.0 Td (Station/timestamp pairs; duplicates not counted as coverage) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 421.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 429.0 Td (Confirmed missing observations) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 421.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 429.0 Td (250) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 421.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 429.0 Td (From existing missing-interval evidence) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 400.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 408.0 Td (Redundant duplicate observations) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 400.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 408.0 Td (144) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 400.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 408.0 Td (Identical duplicate rows only) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 379.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 387.0 Td (Sensor measurements flagged for exclusion) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 379.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 387.0 Td (938) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 379.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 387.0 Td (Unique station/row/sensor cells) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 358.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 366.0 Td (GPS-related failure events) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 358.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 366.0 Td (206) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 358.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 366.0 Td (Consolidated GPS metadata flags) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 337.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 345.0 Td (Total consolidated problems) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 337.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 345.0 Td (251) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 337.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 345.0 Td (Rows in flags.csv) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 32.0 316.0 190.0 21.0 re B
+0.150 0.200 0.250 rg BT /F2 7.0 Tf 35.0 324.0 Td (Unresolved findings) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 222.0 316.0 75.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 225.0 324.0 Td (39) Tj ET
+1.000 1.000 1.000 rg 0.750 0.800 0.840 RG 297.0 316.0 266.0 21.0 re B
+0.150 0.200 0.250 rg BT /F1 7.0 Tf 300.0 324.0 Td (Entries retained in flags_review.json) Tj ET
+0.350 0.400 0.450 rg BT /F1 6.8 Tf 32.0 303.0 Td (Unresolved findings retained for review: 39. Keep actions retain original data without modification.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000017769 00000 n 
+0000017905 00000 n 
+0000025064 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+25200
+%%EOF

@@ -1,6 +1,6 @@
 import unittest
 
-from gps_validator import parse_nmea_record, parse_nmea_records, validate_gps_station
+from helper.gps_validator import parse_nmea_record, parse_nmea_records, validate_gps_station
 
 
 def gps_record(line, logger_timestamp, line_number):

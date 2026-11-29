@@ -1,0 +1,3062 @@
+{
+  "unresolved": [
+    {
+      "review_id": "REVIEW-000001",
+      "anomaly_ids": [
+        "ANOM-000002"
+      ],
+      "station_id": "S06",
+      "channel": "all",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 10:10",
+      "end_utc": "2025-03-24 10:10",
+      "affected_records": [
+        3375,
+        3411
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3375,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:10",
+              "temp_c": "0.5",
+              "rh_pct": "61.0",
+              "pressure_hpa": "805.2",
+              "wind_kmh": "4.6",
+              "wind_dir_deg": "194",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:10",
+              "temp_c": 0.5,
+              "rh_pct": 61,
+              "pressure_hpa": 805.2,
+              "wind_kmh": 4.6,
+              "wind_dir_deg": 194,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:10"
+            }
+          },
+          {
+            "source_row_number": 3411,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:10",
+              "temp_c": "14.6",
+              "rh_pct": "31.0",
+              "pressure_hpa": "813.5",
+              "wind_kmh": "17.2",
+              "wind_dir_deg": "247",
+              "rain_mm": "0.0",
+              "ghi_wm2": "525"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:10",
+              "temp_c": 14.6,
+              "rh_pct": 31,
+              "pressure_hpa": 813.5,
+              "wind_kmh": 17.2,
+              "wind_dir_deg": 247,
+              "rain_mm": 0,
+              "ghi_wm2": 525,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:10"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000002",
+      "anomaly_ids": [
+        "ANOM-000003"
+      ],
+      "station_id": "S06",
+      "channel": "all",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 10:20",
+      "end_utc": "2025-03-24 10:20",
+      "affected_records": [
+        3376,
+        3412
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3376,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:20",
+              "temp_c": "0.7",
+              "rh_pct": "61.0",
+              "pressure_hpa": "805.0",
+              "wind_kmh": "6.4",
+              "wind_dir_deg": "193",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:20",
+              "temp_c": 0.7,
+              "rh_pct": 61,
+              "pressure_hpa": 805,
+              "wind_kmh": 6.4,
+              "wind_dir_deg": 193,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:20"
+            }
+          },
+          {
+            "source_row_number": 3412,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:20",
+              "temp_c": "15.2",
+              "rh_pct": "28.0",
+              "pressure_hpa": "813.5",
+              "wind_kmh": "15.8",
+              "wind_dir_deg": "254",
+              "rain_mm": "0.0",
+              "ghi_wm2": "617"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:20",
+              "temp_c": 15.2,
+              "rh_pct": 28,
+              "pressure_hpa": 813.5,
+              "wind_kmh": 15.8,
+              "wind_dir_deg": 254,
+              "rain_mm": 0,
+              "ghi_wm2": 617,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:20"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000003",
+      "anomaly_ids": [
+        "ANOM-000004"
+      ],
+      "station_id": "S06",
+      "channel": "all",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 10:30",
+      "end_utc": "2025-03-24 10:30",
+      "affected_records": [
+        3377,
+        3413
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3377,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:30",
+              "temp_c": "0.4",
+              "rh_pct": "62.0",
+              "pressure_hpa": "804.9",
+              "wind_kmh": "6.4",
+              "wind_dir_deg": "213",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:30",
+              "temp_c": 0.4,
+              "rh_pct": 62,
+              "pressure_hpa": 804.9,
+              "wind_kmh": 6.4,
+              "wind_dir_deg": 213,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:30"
+            }
+          },
+          {
+            "source_row_number": 3413,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:30",
+              "temp_c": "15.7",
+              "rh_pct": "26.0",
+              "pressure_hpa": "813.8",
+              "wind_kmh": "18.4",
+              "wind_dir_deg": "288",
+              "rain_mm": "0.0",
+              "ghi_wm2": "617"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:30",
+              "temp_c": 15.7,
+              "rh_pct": 26,
+              "pressure_hpa": 813.8,
+              "wind_kmh": 18.4,
+              "wind_dir_deg": 288,
+              "rain_mm": 0,
+              "ghi_wm2": 617,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:30"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000004",
+      "anomaly_ids": [
+        "ANOM-000005"
+      ],
+      "station_id": "S06",
+      "channel": "all",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 10:40",
+      "end_utc": "2025-03-24 10:40",
+      "affected_records": [
+        3378,
+        3414
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3378,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:40",
+              "temp_c": "0.8",
+              "rh_pct": "64.0",
+              "pressure_hpa": "805.0",
+              "wind_kmh": "12.0",
+              "wind_dir_deg": "204",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:40",
+              "temp_c": 0.8,
+              "rh_pct": 64,
+              "pressure_hpa": 805,
+              "wind_kmh": 12,
+              "wind_dir_deg": 204,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:40"
+            }
+          },
+          {
+            "source_row_number": 3414,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:40",
+              "temp_c": "16.1",
+              "rh_pct": "26.0",
+              "pressure_hpa": "813.7",
+              "wind_kmh": "14.1",
+              "wind_dir_deg": "272",
+              "rain_mm": "0.0",
+              "ghi_wm2": "589"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:40",
+              "temp_c": 16.1,
+              "rh_pct": 26,
+              "pressure_hpa": 813.7,
+              "wind_kmh": 14.1,
+              "wind_dir_deg": 272,
+              "rain_mm": 0,
+              "ghi_wm2": 589,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:40"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000005",
+      "anomaly_ids": [
+        "ANOM-000006"
+      ],
+      "station_id": "S06",
+      "channel": "all",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 10:50",
+      "end_utc": "2025-03-24 10:50",
+      "affected_records": [
+        3379,
+        3415
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3379,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:50",
+              "temp_c": "0.4",
+              "rh_pct": "63.0",
+              "pressure_hpa": "804.9",
+              "wind_kmh": "9.7",
+              "wind_dir_deg": "203",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:50",
+              "temp_c": 0.4,
+              "rh_pct": 63,
+              "pressure_hpa": 804.9,
+              "wind_kmh": 9.7,
+              "wind_dir_deg": 203,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:50"
+            }
+          },
+          {
+            "source_row_number": 3415,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 10:50",
+              "temp_c": "16.7",
+              "rh_pct": "21.0",
+              "pressure_hpa": "814.1",
+              "wind_kmh": "12.5",
+              "wind_dir_deg": "290",
+              "rain_mm": "0.0",
+              "ghi_wm2": "637"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 10:50",
+              "temp_c": 16.7,
+              "rh_pct": 21,
+              "pressure_hpa": 814.1,
+              "wind_kmh": 12.5,
+              "wind_dir_deg": 290,
+              "rain_mm": 0,
+              "ghi_wm2": 637,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 10:50"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000006",
+      "anomaly_ids": [
+        "ANOM-000007"
+      ],
+      "station_id": "S06",
+      "channel": "all",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 11:00",
+      "end_utc": "2025-03-24 11:00",
+      "affected_records": [
+        3380,
+        3416
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3380,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:00",
+              "temp_c": "0.6",
+              "rh_pct": "61.0",
+              "pressure_hpa": "804.9",
+              "wind_kmh": "9.4",
+              "wind_dir_deg": "171",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:00",
+              "temp_c": 0.6,
+              "rh_pct": 61,
+              "pressure_hpa": 804.9,
+              "wind_kmh": 9.4,
+              "wind_dir_deg": 171,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:00"
+            }
+          },
+          {
+            "source_row_number": 3416,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:00",
+              "temp_c": "16.7",
+              "rh_pct": "23.0",
+              "pressure_hpa": "814.1",
+              "wind_kmh": "11.6",
+              "wind_dir_deg": "288",
+              "rain_mm": "0.0",
+              "ghi_wm2": "623"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:00",
+              "temp_c": 16.7,
+              "rh_pct": 23,
+              "pressure_hpa": 814.1,
+              "wind_kmh": 11.6,
+              "wind_dir_deg": 288,
+              "rain_mm": 0,
+              "ghi_wm2": 623,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:00"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000007",
+      "anomaly_ids": [
+        "ANOM-000008"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 11:10",
+      "end_utc": "2025-03-24 11:10",
+      "affected_records": [
+        3381,
+        3417
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3381,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:10",
+              "temp_c": "0.9",
+              "rh_pct": "63.0",
+              "pressure_hpa": "805.2",
+              "wind_kmh": "9.4",
+              "wind_dir_deg": "223",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:10",
+              "temp_c": 0.9,
+              "rh_pct": 63,
+              "pressure_hpa": 805.2,
+              "wind_kmh": 9.4,
+              "wind_dir_deg": 223,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:10"
+            }
+          },
+          {
+            "source_row_number": 3417,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:10",
+              "temp_c": "17.0",
+              "rh_pct": "24.0",
+              "pressure_hpa": "814.3",
+              "wind_kmh": "10.2",
+              "wind_dir_deg": "277",
+              "rain_mm": "0.0",
+              "ghi_wm2": "588"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:10",
+              "temp_c": 17,
+              "rh_pct": 24,
+              "pressure_hpa": 814.3,
+              "wind_kmh": 10.2,
+              "wind_dir_deg": 277,
+              "rain_mm": 0,
+              "ghi_wm2": 588,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:10"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000008",
+      "anomaly_ids": [
+        "ANOM-000009"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 11:20",
+      "end_utc": "2025-03-24 11:20",
+      "affected_records": [
+        3382,
+        3418
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3382,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:20",
+              "temp_c": "1.2",
+              "rh_pct": "61.0",
+              "pressure_hpa": "805.3",
+              "wind_kmh": "6.8",
+              "wind_dir_deg": "235",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:20",
+              "temp_c": 1.2,
+              "rh_pct": 61,
+              "pressure_hpa": 805.3,
+              "wind_kmh": 6.8,
+              "wind_dir_deg": 235,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:20"
+            }
+          },
+          {
+            "source_row_number": 3418,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:20",
+              "temp_c": "17.2",
+              "rh_pct": "25.0",
+              "pressure_hpa": "814.5",
+              "wind_kmh": "13.1",
+              "wind_dir_deg": "283",
+              "rain_mm": "0.0",
+              "ghi_wm2": "691"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:20",
+              "temp_c": 17.2,
+              "rh_pct": 25,
+              "pressure_hpa": 814.5,
+              "wind_kmh": 13.1,
+              "wind_dir_deg": 283,
+              "rain_mm": 0,
+              "ghi_wm2": 691,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:20"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000009",
+      "anomaly_ids": [
+        "ANOM-000010"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 11:30",
+      "end_utc": "2025-03-24 11:30",
+      "affected_records": [
+        3383,
+        3419
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3383,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:30",
+              "temp_c": "1.5",
+              "rh_pct": "59.0",
+              "pressure_hpa": "805.6",
+              "wind_kmh": "8.6",
+              "wind_dir_deg": "213",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:30",
+              "temp_c": 1.5,
+              "rh_pct": 59,
+              "pressure_hpa": 805.6,
+              "wind_kmh": 8.6,
+              "wind_dir_deg": 213,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:30"
+            }
+          },
+          {
+            "source_row_number": 3419,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:30",
+              "temp_c": "17.4",
+              "rh_pct": "22.0",
+              "pressure_hpa": "814.6",
+              "wind_kmh": "10.1",
+              "wind_dir_deg": "284",
+              "rain_mm": "0.0",
+              "ghi_wm2": "662"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:30",
+              "temp_c": 17.4,
+              "rh_pct": 22,
+              "pressure_hpa": 814.6,
+              "wind_kmh": 10.1,
+              "wind_dir_deg": 284,
+              "rain_mm": 0,
+              "ghi_wm2": 662,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:30"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000010",
+      "anomaly_ids": [
+        "ANOM-000011"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 11:40",
+      "end_utc": "2025-03-24 11:40",
+      "affected_records": [
+        3384,
+        3420
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3384,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:40",
+              "temp_c": "1.5",
+              "rh_pct": "60.0",
+              "pressure_hpa": "805.7",
+              "wind_kmh": "7.5",
+              "wind_dir_deg": "236",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:40",
+              "temp_c": 1.5,
+              "rh_pct": 60,
+              "pressure_hpa": 805.7,
+              "wind_kmh": 7.5,
+              "wind_dir_deg": 236,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:40"
+            }
+          },
+          {
+            "source_row_number": 3420,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:40",
+              "temp_c": "17.6",
+              "rh_pct": "21.0",
+              "pressure_hpa": "814.6",
+              "wind_kmh": "7.6",
+              "wind_dir_deg": "299",
+              "rain_mm": "0.0",
+              "ghi_wm2": "736"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:40",
+              "temp_c": 17.6,
+              "rh_pct": 21,
+              "pressure_hpa": 814.6,
+              "wind_kmh": 7.6,
+              "wind_dir_deg": 299,
+              "rain_mm": 0,
+              "ghi_wm2": 736,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:40"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000011",
+      "anomaly_ids": [
+        "ANOM-000012"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 11:50",
+      "end_utc": "2025-03-24 11:50",
+      "affected_records": [
+        3385,
+        3421
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3385,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:50",
+              "temp_c": "1.6",
+              "rh_pct": "56.0",
+              "pressure_hpa": "805.9",
+              "wind_kmh": "8.9",
+              "wind_dir_deg": "208",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:50",
+              "temp_c": 1.6,
+              "rh_pct": 56,
+              "pressure_hpa": 805.9,
+              "wind_kmh": 8.9,
+              "wind_dir_deg": 208,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:50"
+            }
+          },
+          {
+            "source_row_number": 3421,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 11:50",
+              "temp_c": "18.0",
+              "rh_pct": "21.0",
+              "pressure_hpa": "814.6",
+              "wind_kmh": "7.1",
+              "wind_dir_deg": "295",
+              "rain_mm": "0.0",
+              "ghi_wm2": "721"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 11:50",
+              "temp_c": 18,
+              "rh_pct": 21,
+              "pressure_hpa": 814.6,
+              "wind_kmh": 7.1,
+              "wind_dir_deg": 295,
+              "rain_mm": 0,
+              "ghi_wm2": 721,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 11:50"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000012",
+      "anomaly_ids": [
+        "ANOM-000013"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 12:00",
+      "end_utc": "2025-03-24 12:00",
+      "affected_records": [
+        3386,
+        3422
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3386,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:00",
+              "temp_c": "1.8",
+              "rh_pct": "55.0",
+              "pressure_hpa": "805.9",
+              "wind_kmh": "9.1",
+              "wind_dir_deg": "244",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:00",
+              "temp_c": 1.8,
+              "rh_pct": 55,
+              "pressure_hpa": 805.9,
+              "wind_kmh": 9.1,
+              "wind_dir_deg": 244,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:00"
+            }
+          },
+          {
+            "source_row_number": 3422,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:00",
+              "temp_c": "18.0",
+              "rh_pct": "21.0",
+              "pressure_hpa": "814.7",
+              "wind_kmh": "8.1",
+              "wind_dir_deg": "299",
+              "rain_mm": "0.0",
+              "ghi_wm2": "688"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:00",
+              "temp_c": 18,
+              "rh_pct": 21,
+              "pressure_hpa": 814.7,
+              "wind_kmh": 8.1,
+              "wind_dir_deg": 299,
+              "rain_mm": 0,
+              "ghi_wm2": 688,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:00"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000013",
+      "anomaly_ids": [
+        "ANOM-000014"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 12:10",
+      "end_utc": "2025-03-24 12:10",
+      "affected_records": [
+        3387,
+        3423
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3387,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:10",
+              "temp_c": "1.8",
+              "rh_pct": "56.0",
+              "pressure_hpa": "805.9",
+              "wind_kmh": "7.6",
+              "wind_dir_deg": "211",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:10",
+              "temp_c": 1.8,
+              "rh_pct": 56,
+              "pressure_hpa": 805.9,
+              "wind_kmh": 7.6,
+              "wind_dir_deg": 211,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:10"
+            }
+          },
+          {
+            "source_row_number": 3423,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:10",
+              "temp_c": "18.2",
+              "rh_pct": "22.0",
+              "pressure_hpa": "814.7",
+              "wind_kmh": "5.9",
+              "wind_dir_deg": "282",
+              "rain_mm": "0.0",
+              "ghi_wm2": "716"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:10",
+              "temp_c": 18.2,
+              "rh_pct": 22,
+              "pressure_hpa": 814.7,
+              "wind_kmh": 5.9,
+              "wind_dir_deg": 282,
+              "rain_mm": 0,
+              "ghi_wm2": 716,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:10"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000014",
+      "anomaly_ids": [
+        "ANOM-000015"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 12:20",
+      "end_utc": "2025-03-24 12:20",
+      "affected_records": [
+        3388,
+        3424
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3388,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:20",
+              "temp_c": "1.9",
+              "rh_pct": "56.0",
+              "pressure_hpa": "805.8",
+              "wind_kmh": "9.2",
+              "wind_dir_deg": "230",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:20",
+              "temp_c": 1.9,
+              "rh_pct": 56,
+              "pressure_hpa": 805.8,
+              "wind_kmh": 9.2,
+              "wind_dir_deg": 230,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:20"
+            }
+          },
+          {
+            "source_row_number": 3424,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:20",
+              "temp_c": "18.3",
+              "rh_pct": "23.0",
+              "pressure_hpa": "814.7",
+              "wind_kmh": "4.7",
+              "wind_dir_deg": "267",
+              "rain_mm": "0.0",
+              "ghi_wm2": "711"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:20",
+              "temp_c": 18.3,
+              "rh_pct": 23,
+              "pressure_hpa": 814.7,
+              "wind_kmh": 4.7,
+              "wind_dir_deg": 267,
+              "rain_mm": 0,
+              "ghi_wm2": 711,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:20"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000015",
+      "anomaly_ids": [
+        "ANOM-000016"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 12:30",
+      "end_utc": "2025-03-24 12:30",
+      "affected_records": [
+        3389,
+        3425
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3389,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:30",
+              "temp_c": "1.9",
+              "rh_pct": "58.0",
+              "pressure_hpa": "805.7",
+              "wind_kmh": "7.8",
+              "wind_dir_deg": "214",
+              "rain_mm": "0.0",
+              "ghi_wm2": "0"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:30",
+              "temp_c": 1.9,
+              "rh_pct": 58,
+              "pressure_hpa": 805.7,
+              "wind_kmh": 7.8,
+              "wind_dir_deg": 214,
+              "rain_mm": 0,
+              "ghi_wm2": 0,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:30"
+            }
+          },
+          {
+            "source_row_number": 3425,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:30",
+              "temp_c": "18.5",
+              "rh_pct": "22.0",
+              "pressure_hpa": "814.9",
+              "wind_kmh": "4.4",
+              "wind_dir_deg": "279",
+              "rain_mm": "0.0",
+              "ghi_wm2": "708"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:30",
+              "temp_c": 18.5,
+              "rh_pct": 22,
+              "pressure_hpa": 814.9,
+              "wind_kmh": 4.4,
+              "wind_dir_deg": 279,
+              "rain_mm": 0,
+              "ghi_wm2": 708,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:30"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000016",
+      "anomaly_ids": [
+        "ANOM-000017"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 12:40",
+      "end_utc": "2025-03-24 12:40",
+      "affected_records": [
+        3390,
+        3426
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3390,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:40",
+              "temp_c": "1.7",
+              "rh_pct": "59.0",
+              "pressure_hpa": "805.6",
+              "wind_kmh": "7.7",
+              "wind_dir_deg": "226",
+              "rain_mm": "0.0",
+              "ghi_wm2": "11"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:40",
+              "temp_c": 1.7,
+              "rh_pct": 59,
+              "pressure_hpa": 805.6,
+              "wind_kmh": 7.7,
+              "wind_dir_deg": 226,
+              "rain_mm": 0,
+              "ghi_wm2": 11,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:40"
+            }
+          },
+          {
+            "source_row_number": 3426,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:40",
+              "temp_c": "18.6",
+              "rh_pct": "20.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "3.4",
+              "wind_dir_deg": "259",
+              "rain_mm": "0.0",
+              "ghi_wm2": "773"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:40",
+              "temp_c": 18.6,
+              "rh_pct": 20,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 3.4,
+              "wind_dir_deg": 259,
+              "rain_mm": 0,
+              "ghi_wm2": 773,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:40"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000017",
+      "anomaly_ids": [
+        "ANOM-000018"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 12:50",
+      "end_utc": "2025-03-24 12:50",
+      "affected_records": [
+        3391,
+        3427
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3391,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:50",
+              "temp_c": "1.7",
+              "rh_pct": "60.0",
+              "pressure_hpa": "805.4",
+              "wind_kmh": "9.4",
+              "wind_dir_deg": "241",
+              "rain_mm": "0.0",
+              "ghi_wm2": "22"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:50",
+              "temp_c": 1.7,
+              "rh_pct": 60,
+              "pressure_hpa": 805.4,
+              "wind_kmh": 9.4,
+              "wind_dir_deg": 241,
+              "rain_mm": 0,
+              "ghi_wm2": 22,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:50"
+            }
+          },
+          {
+            "source_row_number": 3427,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 12:50",
+              "temp_c": "18.8",
+              "rh_pct": "21.0",
+              "pressure_hpa": "814.9",
+              "wind_kmh": "3.8",
+              "wind_dir_deg": "262",
+              "rain_mm": "0.0",
+              "ghi_wm2": "785"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 12:50",
+              "temp_c": 18.8,
+              "rh_pct": 21,
+              "pressure_hpa": 814.9,
+              "wind_kmh": 3.8,
+              "wind_dir_deg": 262,
+              "rain_mm": 0,
+              "ghi_wm2": 785,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 12:50"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000018",
+      "anomaly_ids": [
+        "ANOM-000019"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 13:00",
+      "end_utc": "2025-03-24 13:00",
+      "affected_records": [
+        3392,
+        3428
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3392,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:00",
+              "temp_c": "2.0",
+              "rh_pct": "59.0",
+              "pressure_hpa": "805.7",
+              "wind_kmh": "9.7",
+              "wind_dir_deg": "239",
+              "rain_mm": "0.0",
+              "ghi_wm2": "32"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:00",
+              "temp_c": 2,
+              "rh_pct": 59,
+              "pressure_hpa": 805.7,
+              "wind_kmh": 9.7,
+              "wind_dir_deg": 239,
+              "rain_mm": 0,
+              "ghi_wm2": 32,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:00"
+            }
+          },
+          {
+            "source_row_number": 3428,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:00",
+              "temp_c": "19.2",
+              "rh_pct": "20.0",
+              "pressure_hpa": "815.0",
+              "wind_kmh": "4.0",
+              "wind_dir_deg": "260",
+              "rain_mm": "0.0",
+              "ghi_wm2": "721"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:00",
+              "temp_c": 19.2,
+              "rh_pct": 20,
+              "pressure_hpa": 815,
+              "wind_kmh": 4,
+              "wind_dir_deg": 260,
+              "rain_mm": 0,
+              "ghi_wm2": 721,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:00"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000019",
+      "anomaly_ids": [
+        "ANOM-000020"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 13:10",
+      "end_utc": "2025-03-24 13:10",
+      "affected_records": [
+        3393,
+        3429
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3393,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:10",
+              "temp_c": "1.8",
+              "rh_pct": "60.0",
+              "pressure_hpa": "805.9",
+              "wind_kmh": "6.0",
+              "wind_dir_deg": "237",
+              "rain_mm": "0.0",
+              "ghi_wm2": "39"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:10",
+              "temp_c": 1.8,
+              "rh_pct": 60,
+              "pressure_hpa": 805.9,
+              "wind_kmh": 6,
+              "wind_dir_deg": 237,
+              "rain_mm": 0,
+              "ghi_wm2": 39,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:10"
+            }
+          },
+          {
+            "source_row_number": 3429,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:10",
+              "temp_c": "19.1",
+              "rh_pct": "19.0",
+              "pressure_hpa": "814.9",
+              "wind_kmh": "2.2",
+              "wind_dir_deg": "229",
+              "rain_mm": "0.0",
+              "ghi_wm2": "787"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:10",
+              "temp_c": 19.1,
+              "rh_pct": 19,
+              "pressure_hpa": 814.9,
+              "wind_kmh": 2.2,
+              "wind_dir_deg": 229,
+              "rain_mm": 0,
+              "ghi_wm2": 787,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:10"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000020",
+      "anomaly_ids": [
+        "ANOM-000021"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 13:20",
+      "end_utc": "2025-03-24 13:20",
+      "affected_records": [
+        3394,
+        3430
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3394,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:20",
+              "temp_c": "2.3",
+              "rh_pct": "58.0",
+              "pressure_hpa": "806.3",
+              "wind_kmh": "8.0",
+              "wind_dir_deg": "232",
+              "rain_mm": "0.0",
+              "ghi_wm2": "52"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:20",
+              "temp_c": 2.3,
+              "rh_pct": 58,
+              "pressure_hpa": 806.3,
+              "wind_kmh": 8,
+              "wind_dir_deg": 232,
+              "rain_mm": 0,
+              "ghi_wm2": 52,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:20"
+            }
+          },
+          {
+            "source_row_number": 3430,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:20",
+              "temp_c": "19.5",
+              "rh_pct": "20.0",
+              "pressure_hpa": "814.9",
+              "wind_kmh": "3.5",
+              "wind_dir_deg": "250",
+              "rain_mm": "0.0",
+              "ghi_wm2": "778"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:20",
+              "temp_c": 19.5,
+              "rh_pct": 20,
+              "pressure_hpa": 814.9,
+              "wind_kmh": 3.5,
+              "wind_dir_deg": 250,
+              "rain_mm": 0,
+              "ghi_wm2": 778,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:20"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000021",
+      "anomaly_ids": [
+        "ANOM-000022"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 13:30",
+      "end_utc": "2025-03-24 13:30",
+      "affected_records": [
+        3395,
+        3431
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3395,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:30",
+              "temp_c": "3.0",
+              "rh_pct": "55.0",
+              "pressure_hpa": "806.7",
+              "wind_kmh": "7.6",
+              "wind_dir_deg": "218",
+              "rain_mm": "0.0",
+              "ghi_wm2": "60"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:30",
+              "temp_c": 3,
+              "rh_pct": 55,
+              "pressure_hpa": 806.7,
+              "wind_kmh": 7.6,
+              "wind_dir_deg": 218,
+              "rain_mm": 0,
+              "ghi_wm2": 60,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:30"
+            }
+          },
+          {
+            "source_row_number": 3431,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:30",
+              "temp_c": "19.6",
+              "rh_pct": "22.0",
+              "pressure_hpa": "815.1",
+              "wind_kmh": "3.8",
+              "wind_dir_deg": "241",
+              "rain_mm": "0.0",
+              "ghi_wm2": "793"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:30",
+              "temp_c": 19.6,
+              "rh_pct": 22,
+              "pressure_hpa": 815.1,
+              "wind_kmh": 3.8,
+              "wind_dir_deg": 241,
+              "rain_mm": 0,
+              "ghi_wm2": 793,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:30"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000022",
+      "anomaly_ids": [
+        "ANOM-000023"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 13:40",
+      "end_utc": "2025-03-24 13:40",
+      "affected_records": [
+        3396,
+        3432
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3396,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:40",
+              "temp_c": "3.6",
+              "rh_pct": "54.0",
+              "pressure_hpa": "807.4",
+              "wind_kmh": "8.0",
+              "wind_dir_deg": "224",
+              "rain_mm": "0.0",
+              "ghi_wm2": "96"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:40",
+              "temp_c": 3.6,
+              "rh_pct": 54,
+              "pressure_hpa": 807.4,
+              "wind_kmh": 8,
+              "wind_dir_deg": 224,
+              "rain_mm": 0,
+              "ghi_wm2": 96,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:40"
+            }
+          },
+          {
+            "source_row_number": 3432,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:40",
+              "temp_c": "19.6",
+              "rh_pct": "20.0",
+              "pressure_hpa": "815.0",
+              "wind_kmh": "3.9",
+              "wind_dir_deg": "251",
+              "rain_mm": "0.0",
+              "ghi_wm2": "801"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:40",
+              "temp_c": 19.6,
+              "rh_pct": 20,
+              "pressure_hpa": 815,
+              "wind_kmh": 3.9,
+              "wind_dir_deg": 251,
+              "rain_mm": 0,
+              "ghi_wm2": 801,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:40"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000023",
+      "anomaly_ids": [
+        "ANOM-000024"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 13:50",
+      "end_utc": "2025-03-24 13:50",
+      "affected_records": [
+        3397,
+        3433
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3397,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:50",
+              "temp_c": "4.2",
+              "rh_pct": "54.0",
+              "pressure_hpa": "808.1",
+              "wind_kmh": "7.4",
+              "wind_dir_deg": "242",
+              "rain_mm": "0.0",
+              "ghi_wm2": "119"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:50",
+              "temp_c": 4.2,
+              "rh_pct": 54,
+              "pressure_hpa": 808.1,
+              "wind_kmh": 7.4,
+              "wind_dir_deg": 242,
+              "rain_mm": 0,
+              "ghi_wm2": 119,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:50"
+            }
+          },
+          {
+            "source_row_number": 3433,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 13:50",
+              "temp_c": "19.8",
+              "rh_pct": "18.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "5.4",
+              "wind_dir_deg": "240",
+              "rain_mm": "0.0",
+              "ghi_wm2": "673"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 13:50",
+              "temp_c": 19.8,
+              "rh_pct": 18,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 5.4,
+              "wind_dir_deg": 240,
+              "rain_mm": 0,
+              "ghi_wm2": 673,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 13:50"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000024",
+      "anomaly_ids": [
+        "ANOM-000025"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 14:00",
+      "end_utc": "2025-03-24 14:00",
+      "affected_records": [
+        3398,
+        3434
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3398,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:00",
+              "temp_c": "5.3",
+              "rh_pct": "52.0",
+              "pressure_hpa": "808.8",
+              "wind_kmh": "9.8",
+              "wind_dir_deg": "219",
+              "rain_mm": "0.0",
+              "ghi_wm2": "159"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:00",
+              "temp_c": 5.3,
+              "rh_pct": 52,
+              "pressure_hpa": 808.8,
+              "wind_kmh": 9.8,
+              "wind_dir_deg": 219,
+              "rain_mm": 0,
+              "ghi_wm2": 159,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:00"
+            }
+          },
+          {
+            "source_row_number": 3434,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:00",
+              "temp_c": "19.9",
+              "rh_pct": "18.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "6.0",
+              "wind_dir_deg": "234",
+              "rain_mm": "0.0",
+              "ghi_wm2": "670"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:00",
+              "temp_c": 19.9,
+              "rh_pct": 18,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 6,
+              "wind_dir_deg": 234,
+              "rain_mm": 0,
+              "ghi_wm2": 670,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:00"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000025",
+      "anomaly_ids": [
+        "ANOM-000026"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 14:10",
+      "end_utc": "2025-03-24 14:10",
+      "affected_records": [
+        3399,
+        3435
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3399,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:10",
+              "temp_c": "6.1",
+              "rh_pct": "49.0",
+              "pressure_hpa": "809.4",
+              "wind_kmh": "7.3",
+              "wind_dir_deg": "239",
+              "rain_mm": "0.0",
+              "ghi_wm2": "204"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:10",
+              "temp_c": 6.1,
+              "rh_pct": 49,
+              "pressure_hpa": 809.4,
+              "wind_kmh": 7.3,
+              "wind_dir_deg": 239,
+              "rain_mm": 0,
+              "ghi_wm2": 204,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:10"
+            }
+          },
+          {
+            "source_row_number": 3435,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:10",
+              "temp_c": "20.3",
+              "rh_pct": "19.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "6.8",
+              "wind_dir_deg": "261",
+              "rain_mm": "0.0",
+              "ghi_wm2": "690"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:10",
+              "temp_c": 20.3,
+              "rh_pct": 19,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 6.8,
+              "wind_dir_deg": 261,
+              "rain_mm": 0,
+              "ghi_wm2": 690,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:10"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000026",
+      "anomaly_ids": [
+        "ANOM-000027"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 14:20",
+      "end_utc": "2025-03-24 14:20",
+      "affected_records": [
+        3400,
+        3436
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3400,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:20",
+              "temp_c": "6.9",
+              "rh_pct": "47.0",
+              "pressure_hpa": "810.1",
+              "wind_kmh": "10.2",
+              "wind_dir_deg": "232",
+              "rain_mm": "0.0",
+              "ghi_wm2": "221"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:20",
+              "temp_c": 6.9,
+              "rh_pct": 47,
+              "pressure_hpa": 810.1,
+              "wind_kmh": 10.2,
+              "wind_dir_deg": 232,
+              "rain_mm": 0,
+              "ghi_wm2": 221,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:20"
+            }
+          },
+          {
+            "source_row_number": 3436,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:20",
+              "temp_c": "20.1",
+              "rh_pct": "20.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "6.8",
+              "wind_dir_deg": "243",
+              "rain_mm": "0.0",
+              "ghi_wm2": "677"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:20",
+              "temp_c": 20.1,
+              "rh_pct": 20,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 6.8,
+              "wind_dir_deg": 243,
+              "rain_mm": 0,
+              "ghi_wm2": 677,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:20"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000027",
+      "anomaly_ids": [
+        "ANOM-000028"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 14:30",
+      "end_utc": "2025-03-24 14:30",
+      "affected_records": [
+        3401,
+        3437
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3401,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:30",
+              "temp_c": "8.1",
+              "rh_pct": "46.0",
+              "pressure_hpa": "810.9",
+              "wind_kmh": "11.2",
+              "wind_dir_deg": "236",
+              "rain_mm": "0.0",
+              "ghi_wm2": "235"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:30",
+              "temp_c": 8.1,
+              "rh_pct": 46,
+              "pressure_hpa": 810.9,
+              "wind_kmh": 11.2,
+              "wind_dir_deg": 236,
+              "rain_mm": 0,
+              "ghi_wm2": 235,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:30"
+            }
+          },
+          {
+            "source_row_number": 3437,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:30",
+              "temp_c": "20.4",
+              "rh_pct": "19.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "7.5",
+              "wind_dir_deg": "254",
+              "rain_mm": "0.0",
+              "ghi_wm2": "656"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:30",
+              "temp_c": 20.4,
+              "rh_pct": 19,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 7.5,
+              "wind_dir_deg": 254,
+              "rain_mm": 0,
+              "ghi_wm2": 656,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:30"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000028",
+      "anomaly_ids": [
+        "ANOM-000029"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 14:40",
+      "end_utc": "2025-03-24 14:40",
+      "affected_records": [
+        3402,
+        3438
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3402,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:40",
+              "temp_c": "9.3",
+              "rh_pct": "43.0",
+              "pressure_hpa": "811.4",
+              "wind_kmh": "9.3",
+              "wind_dir_deg": "234",
+              "rain_mm": "0.0",
+              "ghi_wm2": "294"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:40",
+              "temp_c": 9.3,
+              "rh_pct": 43,
+              "pressure_hpa": 811.4,
+              "wind_kmh": 9.3,
+              "wind_dir_deg": 234,
+              "rain_mm": 0,
+              "ghi_wm2": 294,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:40"
+            }
+          },
+          {
+            "source_row_number": 3438,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:40",
+              "temp_c": "20.3",
+              "rh_pct": "19.0",
+              "pressure_hpa": "814.7",
+              "wind_kmh": "10.0",
+              "wind_dir_deg": "226",
+              "rain_mm": "0.0",
+              "ghi_wm2": "587"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:40",
+              "temp_c": 20.3,
+              "rh_pct": 19,
+              "pressure_hpa": 814.7,
+              "wind_kmh": 10,
+              "wind_dir_deg": 226,
+              "rain_mm": 0,
+              "ghi_wm2": 587,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:40"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000029",
+      "anomaly_ids": [
+        "ANOM-000030"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 14:50",
+      "end_utc": "2025-03-24 14:50",
+      "affected_records": [
+        3403,
+        3439
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3403,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:50",
+              "temp_c": "10.3",
+              "rh_pct": "41.0",
+              "pressure_hpa": "811.9",
+              "wind_kmh": "14.0",
+              "wind_dir_deg": "240",
+              "rain_mm": "0.0",
+              "ghi_wm2": "323"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:50",
+              "temp_c": 10.3,
+              "rh_pct": 41,
+              "pressure_hpa": 811.9,
+              "wind_kmh": 14,
+              "wind_dir_deg": 240,
+              "rain_mm": 0,
+              "ghi_wm2": 323,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:50"
+            }
+          },
+          {
+            "source_row_number": 3439,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 14:50",
+              "temp_c": "20.4",
+              "rh_pct": "17.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "6.5",
+              "wind_dir_deg": "232",
+              "rain_mm": "0.0",
+              "ghi_wm2": "628"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 14:50",
+              "temp_c": 20.4,
+              "rh_pct": 17,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 6.5,
+              "wind_dir_deg": 232,
+              "rain_mm": 0,
+              "ghi_wm2": 628,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 14:50"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000030",
+      "anomaly_ids": [
+        "ANOM-000031"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 15:00",
+      "end_utc": "2025-03-24 15:00",
+      "affected_records": [
+        3404,
+        3440
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3404,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:00",
+              "temp_c": "11.1",
+              "rh_pct": "37.0",
+              "pressure_hpa": "812.3",
+              "wind_kmh": "14.1",
+              "wind_dir_deg": "241",
+              "rain_mm": "0.0",
+              "ghi_wm2": "390"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:00",
+              "temp_c": 11.1,
+              "rh_pct": 37,
+              "pressure_hpa": 812.3,
+              "wind_kmh": 14.1,
+              "wind_dir_deg": 241,
+              "rain_mm": 0,
+              "ghi_wm2": 390,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:00"
+            }
+          },
+          {
+            "source_row_number": 3440,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:00",
+              "temp_c": "20.5",
+              "rh_pct": "19.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "8.8",
+              "wind_dir_deg": "226",
+              "rain_mm": "0.0",
+              "ghi_wm2": "604"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:00",
+              "temp_c": 20.5,
+              "rh_pct": 19,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 8.8,
+              "wind_dir_deg": 226,
+              "rain_mm": 0,
+              "ghi_wm2": 604,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:00"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000031",
+      "anomaly_ids": [
+        "ANOM-000032"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 15:10",
+      "end_utc": "2025-03-24 15:10",
+      "affected_records": [
+        3405,
+        3441
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3405,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:10",
+              "temp_c": "11.9",
+              "rh_pct": "36.0",
+              "pressure_hpa": "812.5",
+              "wind_kmh": "11.2",
+              "wind_dir_deg": "264",
+              "rain_mm": "0.0",
+              "ghi_wm2": "395"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:10",
+              "temp_c": 11.9,
+              "rh_pct": 36,
+              "pressure_hpa": 812.5,
+              "wind_kmh": 11.2,
+              "wind_dir_deg": 264,
+              "rain_mm": 0,
+              "ghi_wm2": 395,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:10"
+            }
+          },
+          {
+            "source_row_number": 3441,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:10",
+              "temp_c": "20.5",
+              "rh_pct": "16.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "7.4",
+              "wind_dir_deg": "253",
+              "rain_mm": "0.0",
+              "ghi_wm2": "574"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:10",
+              "temp_c": 20.5,
+              "rh_pct": 16,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 7.4,
+              "wind_dir_deg": 253,
+              "rain_mm": 0,
+              "ghi_wm2": 574,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:10"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000032",
+      "anomaly_ids": [
+        "ANOM-000033"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 15:20",
+      "end_utc": "2025-03-24 15:20",
+      "affected_records": [
+        3406,
+        3442
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3406,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:20",
+              "temp_c": "12.3",
+              "rh_pct": "34.0",
+              "pressure_hpa": "812.9",
+              "wind_kmh": "13.8",
+              "wind_dir_deg": "263",
+              "rain_mm": "0.0",
+              "ghi_wm2": "422"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:20",
+              "temp_c": 12.3,
+              "rh_pct": 34,
+              "pressure_hpa": 812.9,
+              "wind_kmh": 13.8,
+              "wind_dir_deg": 263,
+              "rain_mm": 0,
+              "ghi_wm2": 422,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:20"
+            }
+          },
+          {
+            "source_row_number": 3442,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:20",
+              "temp_c": "20.4",
+              "rh_pct": "17.0",
+              "pressure_hpa": "814.8",
+              "wind_kmh": "8.9",
+              "wind_dir_deg": "276",
+              "rain_mm": "0.0",
+              "ghi_wm2": "559"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:20",
+              "temp_c": 20.4,
+              "rh_pct": 17,
+              "pressure_hpa": 814.8,
+              "wind_kmh": 8.9,
+              "wind_dir_deg": 276,
+              "rain_mm": 0,
+              "ghi_wm2": 559,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:20"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000033",
+      "anomaly_ids": [
+        "ANOM-000034"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 15:30",
+      "end_utc": "2025-03-24 15:30",
+      "affected_records": [
+        3407,
+        3443
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3407,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:30",
+              "temp_c": "13.0",
+              "rh_pct": "34.0",
+              "pressure_hpa": "813.0",
+              "wind_kmh": "19.7",
+              "wind_dir_deg": "236",
+              "rain_mm": "0.0",
+              "ghi_wm2": "433"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:30",
+              "temp_c": 13,
+              "rh_pct": 34,
+              "pressure_hpa": 813,
+              "wind_kmh": 19.7,
+              "wind_dir_deg": 236,
+              "rain_mm": 0,
+              "ghi_wm2": 433,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:30"
+            }
+          },
+          {
+            "source_row_number": 3443,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:30",
+              "temp_c": "20.6",
+              "rh_pct": "18.0",
+              "pressure_hpa": "814.9",
+              "wind_kmh": "7.5",
+              "wind_dir_deg": "255",
+              "rain_mm": "0.0",
+              "ghi_wm2": "507"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:30",
+              "temp_c": 20.6,
+              "rh_pct": 18,
+              "pressure_hpa": 814.9,
+              "wind_kmh": 7.5,
+              "wind_dir_deg": 255,
+              "rain_mm": 0,
+              "ghi_wm2": 507,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:30"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000034",
+      "anomaly_ids": [
+        "ANOM-000035"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 15:40",
+      "end_utc": "2025-03-24 15:40",
+      "affected_records": [
+        3408,
+        3444
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3408,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:40",
+              "temp_c": "13.5",
+              "rh_pct": "33.0",
+              "pressure_hpa": "813.2",
+              "wind_kmh": "20.2",
+              "wind_dir_deg": "241",
+              "rain_mm": "0.0",
+              "ghi_wm2": "476"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:40",
+              "temp_c": 13.5,
+              "rh_pct": 33,
+              "pressure_hpa": 813.2,
+              "wind_kmh": 20.2,
+              "wind_dir_deg": 241,
+              "rain_mm": 0,
+              "ghi_wm2": 476,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:40"
+            }
+          },
+          {
+            "source_row_number": 3444,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:40",
+              "temp_c": "20.4",
+              "rh_pct": "21.0",
+              "pressure_hpa": "815.0",
+              "wind_kmh": "7.4",
+              "wind_dir_deg": "271",
+              "rain_mm": "0.0",
+              "ghi_wm2": "540"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:40",
+              "temp_c": 20.4,
+              "rh_pct": 21,
+              "pressure_hpa": 815,
+              "wind_kmh": 7.4,
+              "wind_dir_deg": 271,
+              "rain_mm": 0,
+              "ghi_wm2": 540,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:40"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000035",
+      "anomaly_ids": [
+        "ANOM-000036"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 15:50",
+      "end_utc": "2025-03-24 15:50",
+      "affected_records": [
+        3409,
+        3445
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3409,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:50",
+              "temp_c": "13.5",
+              "rh_pct": "31.0",
+              "pressure_hpa": "813.3",
+              "wind_kmh": "15.4",
+              "wind_dir_deg": "263",
+              "rain_mm": "0.0",
+              "ghi_wm2": "509"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:50",
+              "temp_c": 13.5,
+              "rh_pct": 31,
+              "pressure_hpa": 813.3,
+              "wind_kmh": 15.4,
+              "wind_dir_deg": 263,
+              "rain_mm": 0,
+              "ghi_wm2": 509,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:50"
+            }
+          },
+          {
+            "source_row_number": 3445,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 15:50",
+              "temp_c": "20.6",
+              "rh_pct": "18.0",
+              "pressure_hpa": "815.0",
+              "wind_kmh": "8.7",
+              "wind_dir_deg": "287",
+              "rain_mm": "0.0",
+              "ghi_wm2": "475"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 15:50",
+              "temp_c": 20.6,
+              "rh_pct": 18,
+              "pressure_hpa": 815,
+              "wind_kmh": 8.7,
+              "wind_dir_deg": 287,
+              "rain_mm": 0,
+              "ghi_wm2": 475,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 15:50"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000036",
+      "anomaly_ids": [
+        "ANOM-000037"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Conflicting duplicate timestamps require investigation",
+      "start_utc": "2025-03-24 16:00",
+      "end_utc": "2025-03-24 16:00",
+      "affected_records": [
+        3410,
+        3446
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "duplicate_count": 2,
+        "extra_duplicate_rows": 1,
+        "conflicting_channels": [
+          "ghi_wm2",
+          "pressure_hpa",
+          "rh_pct",
+          "temp_c",
+          "wind_dir_deg",
+          "wind_kmh"
+        ],
+        "consecutive": false,
+        "duplicate_kind": "historical_non_consecutive",
+        "records": [
+          {
+            "source_row_number": 3410,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 16:00",
+              "temp_c": "14.0",
+              "rh_pct": "30.0",
+              "pressure_hpa": "813.4",
+              "wind_kmh": "13.0",
+              "wind_dir_deg": "247",
+              "rain_mm": "0.0",
+              "ghi_wm2": "516"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 16:00",
+              "temp_c": 14,
+              "rh_pct": 30,
+              "pressure_hpa": 813.4,
+              "wind_kmh": 13,
+              "wind_dir_deg": 247,
+              "rain_mm": 0,
+              "ghi_wm2": 516,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 16:00"
+            }
+          },
+          {
+            "source_row_number": 3446,
+            "original_values": {
+              "timestamp_utc": "2025-03-24 16:00",
+              "temp_c": "20.8",
+              "rh_pct": "16.0",
+              "pressure_hpa": "815.0",
+              "wind_kmh": "7.1",
+              "wind_dir_deg": "327",
+              "rain_mm": "0.0",
+              "ghi_wm2": "424"
+            },
+            "normalized_values": {
+              "timestamp_utc": "2025-03-24 16:00",
+              "temp_c": 20.8,
+              "rh_pct": 16,
+              "pressure_hpa": 815,
+              "wind_kmh": 7.1,
+              "wind_dir_deg": 327,
+              "rain_mm": 0,
+              "ghi_wm2": 424,
+              "timestamp_precision": "minutes",
+              "timestamp_utc_minute": "2025-03-24 16:00"
+            }
+          }
+        ]
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000037",
+      "anomaly_ids": [
+        "ANOM-000001"
+      ],
+      "station_id": "S06",
+      "channel": "timestamp_utc",
+      "issue": "Invalid or missing normalized value",
+      "start_utc": null,
+      "end_utc": null,
+      "affected_records": [
+        3411
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "kind": "timestamp_interval_mismatch",
+        "previous_timestamp": "2025-03-24 16:00:00",
+        "current_timestamp": "2025-03-24 10:10",
+        "expected_interval_minutes": 10.0,
+        "actual_interval_minutes": -350.0
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000038",
+      "anomaly_ids": [
+        "ANOM-000040"
+      ],
+      "station_id": "S08",
+      "channel": "timestamp_utc",
+      "issue": "Invalid or missing normalized value",
+      "start_utc": null,
+      "end_utc": null,
+      "affected_records": [
+        2246
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "kind": "timestamp_interval_mismatch",
+        "previous_timestamp": "2025-03-16 13:50:00",
+        "current_timestamp": "2025-03-18 01:40",
+        "expected_interval_minutes": 10.0,
+        "actual_interval_minutes": 2150.0
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    },
+    {
+      "review_id": "REVIEW-000039",
+      "anomaly_ids": [
+        "ANOM-000041"
+      ],
+      "station_id": "S08",
+      "channel": "timestamp_utc",
+      "issue": "Invalid or missing normalized value",
+      "start_utc": null,
+      "end_utc": null,
+      "affected_records": [
+        5836
+      ],
+      "gps_source_line_references": [],
+      "evidence": {
+        "kind": "timestamp_interval_mismatch",
+        "previous_timestamp": "2025-04-11 23:50:00",
+        "current_timestamp": "2025-04-05 00:00",
+        "expected_interval_minutes": 10.0,
+        "actual_interval_minutes": -10070.0
+      },
+      "reason": "No evidence-supported exclude, correct, or keep action was available."
+    }
+  ],
+  "source": "/Users/abhishekkarad/Desktop/weather_anomaly_detection/ridgeline_data_pack/output/detected_anomalies.json"
+}
