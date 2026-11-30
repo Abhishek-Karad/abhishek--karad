@@ -1,6 +1,9 @@
-# Weather Monitoring and Anomaly Detection Pipeline
+**Name:** Abhishek Karad  
+**Email:** abhishekkarad29@gmail.com  
+**YouTube Link:** [Demo Video](https://youtu.be/pd-tw3czbqk)  
+**Run:** `python3 checker.py ridgeline_data_pack`
 
-Abhishek Karad
+# Weather Monitoring and Anomaly Detection Pipeline
 
 This project loads weather-station data packs, preserves the original observations, validates structure and physical plausibility, detects temporal anomalies, validates GPS and logger-clock information, consolidates findings into assignment flags, and produces a network health report.
 
