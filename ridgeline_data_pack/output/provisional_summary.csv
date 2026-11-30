@@ -1,9 +1,0 @@
-station_id,provisional_candidate_events,provisional_affected_observations,provisional_affected_channels,candidate_types
-S01,4,1151,"['pressure_hpa', 'rain_mm']","['PERSISTENT_SHIFT', 'RAINFALL_SEQUENCE']"
-S02,6,2643,"['pressure_hpa', 'rain_mm']","['PERSISTENT_SHIFT', 'RAINFALL_SEQUENCE']"
-S03,3,1399,"['pressure_hpa', 'rain_mm']","['PERSISTENT_SHIFT', 'RAINFALL_SEQUENCE']"
-S04,5,2767,"['pressure_hpa', 'rain_mm']","['PERSISTENT_SHIFT', 'RAINFALL_SEQUENCE']"
-S05,4,2455,"['pressure_hpa', 'rain_mm']","['PERSISTENT_SHIFT', 'RAINFALL_SEQUENCE']"
-S06,4,2640,['pressure_hpa'],['PERSISTENT_SHIFT']
-S07,1,1335,['pressure_hpa'],['PERSISTENT_SHIFT']
-S08,2,1884,"['pressure_hpa', 'rain_mm']","['PERSISTENT_SHIFT', 'RAINFALL_SEQUENCE']"

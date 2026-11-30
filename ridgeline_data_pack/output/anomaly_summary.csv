@@ -1,9 +1,0 @@
-station_id,physical_range_violation_events,suspicious_range_events,spike_events,flatline_events,persistent_shift_events,gradual_drift_events,scale_change_events,gps_events,affected_gps_sentences,gps_anomaly_events,gps_affected_weather_timestamps,gps_affected_weather_observations,gps_affected_weather_sensor_cells,total_anomaly_events,weather_anomaly_events,unique_affected_observations,unique_affected_sensor_cells,affected_channels,structural_duplicate_timestamps,structural_missing_intervals
-S01,0,1,0,0,0,0,0,18,18,18,33,33,0,19,1,6,6,['pressure_hpa'],0,0
-S02,0,1,0,0,0,0,0,48,47,48,39,39,0,49,1,18,18,['pressure_hpa'],0,0
-S03,0,3,4,1,0,0,0,16,16,16,26,26,0,24,8,507,507,"['pressure_hpa', 'temp_c']",0,0
-S04,0,0,2,0,0,0,0,27,29,27,83,83,0,29,2,2,2,['rain_mm'],0,0
-S05,29,0,0,0,0,0,0,26,1172,26,6044,6044,0,55,29,451,451,['rh_pct'],0,0
-S06,0,0,0,0,0,0,0,21,529,21,2668,2699,0,60,39,72,2,['timestamp_utc'],36,36
-S07,0,0,0,0,0,0,0,25,26,25,62,62,0,25,0,0,0,[],0,0
-S08,0,0,0,0,0,0,0,26,28,26,70,78,0,175,149,291,4,['timestamp_utc'],144,214
