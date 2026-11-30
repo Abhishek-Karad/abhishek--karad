@@ -102,3 +102,27 @@ This would ensure that any failure of the equipment, communication interruption 
 # Part 5 — By Hand
 
 > Without code or AI, work out roughly at what UTC time the sun is highest at station S04 on 20 March 2025. Show your working in a few lines and say what it is useful for here.
+
+Station 04 Details :
+Parameter	                                                Actual value
+Station:                                        S04 – Foothills Community Garden
+Latitude:                                                           39.754° N
+Longitude:                                                       105.146° W
+Elevation	                                                            1,763 m
+Date	                                                        20 March 2025  
+  
+The Earth rotates ~ 360° in 24 hours 
+                    so 360/24= 15°/hour  
+  
+Which means that each degree of longitude is approx 4 minutes
+so 105.146 x 4 = 420.584 minutes = 7 hours 35 seconds  
+  
+Since S04 lies in Greenwitch : 12:00:00 + 7:00:35 = 19:00:35 UTC  
+  
+Accounting for the approximate equation of time correction of 7.5 minutes on March 20:
+                                                                               19:00:35+00:07:30 = ~19:08 UTC
+  
+Final Approximation : The Sun reaches its highest position in the sky at approximately 19:08 UTC on 20 March 2025, at station S04. A rough longitude-only calculation gives 19:00 UTC.  
+  
+
+
